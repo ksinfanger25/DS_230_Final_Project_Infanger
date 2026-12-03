@@ -13,7 +13,7 @@ your-project-repository/
 │   │   └── MINNESOTA_raw_data_2005_2025.json
 │   │
 │   └── processed/         # Clean, analysis-ready data
-│       └── recalls.csv
-│       └── manufacturers.csv
+│       └── 
+│       └── 
 │
 └── analysis.ipynb         # Final Jupyter Notebook with the analysis
